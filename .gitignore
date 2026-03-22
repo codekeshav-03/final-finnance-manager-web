@@ -6,3 +6,8 @@ coverage/
 *.log
 .env*
 !.env.example
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+node_modules/
+.env
